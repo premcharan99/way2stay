@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Navbar } from '../components/Navbar';
 import { Button } from '../components/Button';
-import { Search, MapPin, Home, Star } from 'lucide-react';
+import { MapPin, Home, Star } from 'lucide-react';
 
 export const Landing = () => {
   return (
